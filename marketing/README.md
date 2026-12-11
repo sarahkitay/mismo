@@ -28,5 +28,6 @@ Keep the product app on a separate project/domain (e.g. `app.mismo.co`).
 ## Pages
 
 - `/` - Home (hero + engagement band)
+- `/how-it-works` - Four pillars (Communication, Education, Documentation, Enforcement)
 - `/features` - Feature grid
-- `/pricing` - $5/employee/month + $199 AI Assistant add-on
+- `/pricing` - Core + optional AI, interactive calculator, beta, demo CTA

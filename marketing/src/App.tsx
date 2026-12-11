@@ -2,19 +2,22 @@ import { useEffect, useState } from 'react';
 import { SiteHeader } from './components/SiteHeader';
 import { SiteFooter } from './components/SiteFooter';
 import { HomePage } from './pages/HomePage';
+import { HowItWorksPage } from './pages/HowItWorksPage';
 import { FeaturesPage } from './pages/FeaturesPage';
 import { PricingPage } from './pages/PricingPage';
 
-export type MarketingPage = 'home' | 'features' | 'pricing';
+export type MarketingPage = 'home' | 'how-it-works' | 'features' | 'pricing';
 
 function pathToPage(pathname: string): MarketingPage {
   const path = pathname.replace(/\/$/, '') || '/';
+  if (path === '/how-it-works') return 'how-it-works';
   if (path === '/features') return 'features';
   if (path === '/pricing') return 'pricing';
   return 'home';
 }
 
 function pageToPath(page: MarketingPage): string {
+  if (page === 'how-it-works') return '/how-it-works';
   if (page === 'features') return '/features';
   if (page === 'pricing') return '/pricing';
   return '/';
@@ -45,6 +48,7 @@ export default function App() {
       <SiteHeader page={page} onNavigate={navigate} />
       <main className="site-main">
         {page === 'home' && <HomePage onNavigate={navigate} />}
+        {page === 'how-it-works' && <HowItWorksPage />}
         {page === 'features' && <FeaturesPage />}
         {page === 'pricing' && <PricingPage />}
       </main>

@@ -61,6 +61,16 @@ export function SiteHeader({ page, onNavigate }: SiteHeaderProps) {
             Home
           </a>
           <a
+            href="/how-it-works"
+            className={page === 'how-it-works' ? 'is-active' : undefined}
+            onClick={(e) => {
+              e.preventDefault();
+              go('how-it-works');
+            }}
+          >
+            How It Works
+          </a>
+          <a
             href="/features"
             className={page === 'features' ? 'is-active' : undefined}
             onClick={(e) => {

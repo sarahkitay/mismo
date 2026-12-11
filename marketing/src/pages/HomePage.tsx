@@ -58,14 +58,14 @@ export function HomePage({ onNavigate }: HomePageProps) {
             violations.
           </p>
           <a
-            href="/features"
+            href="/how-it-works"
             className="text-link"
             onClick={(e) => {
               e.preventDefault();
-              onNavigate('features');
+              onNavigate('how-it-works');
             }}
           >
-            See All Features <span className="arrow" aria-hidden="true">→</span>
+            How It Works <span className="arrow" aria-hidden="true">→</span>
           </a>
         </div>
       </section>

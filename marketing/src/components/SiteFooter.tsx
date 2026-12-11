@@ -37,6 +37,15 @@ export function SiteFooter({ onNavigate }: SiteFooterProps) {
             Home
           </a>
           <a
+            href="/how-it-works"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigate('how-it-works');
+            }}
+          >
+            How It Works
+          </a>
+          <a
             href="/features"
             onClick={(e) => {
               e.preventDefault();
