@@ -1,61 +1,45 @@
+const INCIDENT_QUESTION =
+  "Have you experienced or witnessed an incident or occurrence which you perceive to be a violation of your or your co-worker's employment rights that you have not reported prior to this question.";
+
 export function PhoneMockups() {
   return (
     <div className="phones" aria-hidden="true">
-      <div className="phone phone-welcome">
-        <div className="phone-screen phone-screen-welcome">
-          <p className="welcome-logo">mismo</p>
+      <div className="phone phone-signin">
+        <div className="phone-screen phone-screen-signin">
+          <div className="signin-card">
+            <p className="signin-brand">Mismo</p>
+            <p className="signin-tag">Proactive Risk Infrastructure</p>
+            <p className="signin-label">Email</p>
+            <div className="signin-field">you@company.com</div>
+            <p className="signin-label">Password</p>
+            <div className="signin-field signin-field-password">Password</div>
+            <div className="signin-submit">Sign in</div>
+          </div>
         </div>
       </div>
 
-      <div className="phone phone-dash">
-        <div className="phone-screen phone-screen-dash">
-          <div className="dash-fit">
-            <div className="dash-topbar">
-              <span className="dash-brand">mismo</span>
-              <span className="dash-role">HR</span>
-            </div>
-
-            <div className="dash-body">
-              <p className="dash-eyebrow">Command center</p>
-              <h4 className="dash-title">Risk Command Center</h4>
-
-              <div className="dash-card dash-action">
-                <div className="dash-card-head">
-                  <span>Action required</span>
-                  <span className="dash-count">3</span>
-                </div>
-                <ul className="dash-list">
-                  <li>
-                    <span>Yes responses needing review</span>
-                    <strong>2</strong>
-                  </li>
-                  <li>
-                    <span>Open investigations</span>
-                    <strong>1</strong>
-                  </li>
-                  <li>
-                    <span>Memo sign-offs pending</span>
-                    <strong>4</strong>
-                  </li>
-                </ul>
-                <div className="dash-cta">Open action register →</div>
-              </div>
-
-              <div className="dash-metrics">
-                <div className="dash-metric">
-                  <span>Open reports</span>
-                  <strong>5</strong>
-                </div>
-                <div className="dash-metric">
-                  <span>At risk</span>
-                  <strong>2</strong>
-                </div>
-              </div>
-
-              <div className="dash-card dash-score">
-                <span>Analytics index</span>
-                <strong>8.4</strong>
-                <p>Weighted compliance snapshot</p>
+      <div className="phone phone-checkin">
+        <div className="phone-screen phone-screen-checkin">
+          <div className="app-topbar">
+            <span className="app-menu" />
+            <span className="app-brand">Mismo</span>
+            <span className="app-avatar">SK</span>
+          </div>
+          <div className="checkin-body">
+            <div className="checkin-card">
+              <p className="checkin-step">Question 1 of 2</p>
+              <p className="checkin-kicker">Daily check-in</p>
+              <p className="checkin-meta">09.24.2026 · Mismo</p>
+              <p className="checkin-title">Incident Query</p>
+              <p className="checkin-question">{INCIDENT_QUESTION}</p>
+              <p className="checkin-note">
+                <strong>Note: </strong>
+                You will not be retaliated against for sharing a concern in good faith. Retaliation is
+                against the law and is not tolerated by this company.
+              </p>
+              <div className="checkin-actions">
+                <span className="checkin-no">NO</span>
+                <span className="checkin-yes">YES</span>
               </div>
             </div>
           </div>
